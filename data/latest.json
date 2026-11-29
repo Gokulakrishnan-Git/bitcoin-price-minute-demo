@@ -1,6 +1,6 @@
 {
-  "timestamp_utc": "2026-11-29T02:11:42+00:00",
+  "timestamp_utc": "2026-11-29T10:23:52+00:00",
   "pair": "BTC-USD",
-  "price": "59291.885",
+  "price": "58362.095",
   "source": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
 }
