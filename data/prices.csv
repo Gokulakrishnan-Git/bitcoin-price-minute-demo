@@ -250,3 +250,4 @@ timestamp_utc,currency,price,source
 2026-12-24T06:46:09+00:00,USD,47737.19,https://api.coinbase.com/v2/prices/BTC-USD/spot
 2026-12-24T14:26:57+00:00,USD,48403.46,https://api.coinbase.com/v2/prices/BTC-USD/spot
 2026-12-24T20:08:57+00:00,USD,48334.23,https://api.coinbase.com/v2/prices/BTC-USD/spot
+2026-12-25T00:10:18+00:00,USD,49099.42,https://api.coinbase.com/v2/prices/BTC-USD/spot
